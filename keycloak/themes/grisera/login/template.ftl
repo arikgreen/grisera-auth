@@ -44,7 +44,7 @@
         </#list>
     </#if>
     <script type="module">
-        import { checkCookiesAndSetTimer } from "keycloak/themes/grisera/login${url.resourcesPath}/js/authChecker.js";
+        import { checkCookiesAndSetTimer } from "./keycloak/themes/grisera/login${url.resourcesPath}/js/authChecker.js";
 
         checkCookiesAndSetTimer(
           "${url.ssoLoginInOtherTabsUrl?no_esc}"
